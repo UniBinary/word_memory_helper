@@ -1,0 +1,84 @@
+我看了你做的程序，非常棒！以下是需要你做出的几个改动：
+1.换个字体，Arial有些生硬
+2.把主界面加到边栏中，不然显示不了
+3.练习的时候把确定键的长缩短一点，宽加长一点在“确定”下面显示这是第几个单词：“.../10”
+4.适当地用彩色字
+5.在已经开始联练习后如果用户点击边栏中的其他功能，加一个询问框问用户是否真的要跳转，并说明如果跳转将会失去所有当前练习进度。
+6.在主界面的标题下面加一句英文的名人名言，从我给你的FamousSaying.txt的100句名言中随机取一句
+7.让按钮别这么棱棱角角地，圆滑一点，多用不同的样式。
+谢谢！
+
+
+
+
+
+你好，我是一名中国的初一学生，我编写了一个程序（UniBinaryWordMemoryHelper），用于帮助记忆英语单词。请你阅读代码，帮我修改：
+
+
+
+
+
+我是一名初一学生，我想写一个使用PyQt5的程序用于训练我的数学计算，这是我拟定的style_sheet：
+self.setStyleSheet("""
+    QMainWindow { background-color: #F5F5F5; }
+    QWidget { font-family: 'Microsoft YaHei'; }
+
+    QListWidget { 
+        background-color: #2C3E50;
+        border: none;
+        outline: none;
+        color: #ECF0F1;
+    }
+
+    QListWidget::item { 
+        padding: 15px;
+        height: 50px;
+        border-left: 5px solid transparent;
+    }
+
+    QListWidget::item:hover { 
+        background-color: #34495E; 
+    }
+
+    QListWidget::item:selected { 
+        background-color: #3498DB; 
+        color: white;
+        border-left: 5px solid #FFFFFF;
+    }
+
+    QPushButton {
+        border-radius: 15px;
+        background-color: #3498DB;
+        color: white;
+        padding: 8px;
+    }
+    QPushButton:hover { background-color: #2980B9; }
+    QLineEdit { border: 2px solid #BDC3C7; border-radius: 10px; padding: 5px; background: white; }
+""")
+窗口标题为：“UniBinary数学计算训练程序”
+这个程序有一个左边栏，分别显示：首页，解方程，计算，设置
+1.首页显示标题：“UniBinary数学计算训练程序”
+2.解方程
+从边栏切换到此后，显示一个按钮：开始练习
+点击后：
+程序随机出几个一元一次方程（个数可以再在“设置”中调整，默认为10），一次在画面中展示一个（未知数可以在“设置”中调整默认为x。使用LaTeX），每一个方程用户只需给出结果即可，下方有一个确认按钮（或按Enter确定）。下方是用字符模拟的例子：
+```
+5(3+5x)=9x-3
+
+          x = [输入框]（等号对齐）
+```
+将用户做每一道题的时间记录下来。
+最后，在所有方程解答完毕后，一起显示每一个方程的对错、用时以及用户答案和正确答案。下方有一个按钮：确定。按下之后弹出一个提示框：练习已完成，是否重新开始练习，选是则重新开始，选否则回到“开始练习”按钮。
+3.计算
+和解方程的逻辑差不多，只不过出的是初一的数字计算题。同样，出题数量也可以在设置中更改默认为10。也用LaTeX。也要计时。计算完后也要显示结果。也要问是否重新开始练习
+4.设置
+有两个设置选项
+(1)解方程一次练习数量
+(2)计算一次练习数量
+
+
+
+
+
+
+我是一名中国的初一学生，这是我开发的单词学习程序。现在，请帮我把Level2Words.txt整理成像Level2WordBase.md那样格式的md文件（Level2Words.txt每行一个单词，忽略后面的内容，忽略带有人称代词、物主代词、冠词等无法填入表格的词性的单词。在新生成的md文件中正确填入单词释义及音标，并根据单词常用性填写“常用性”一栏，“熟练度”全部为50），并以md源码格式给我完整的文件，谢谢！
